@@ -1,0 +1,130 @@
+/* Base Reset & Accessible Design Tokens */
+:root {
+  --bg-canvas: #060d1f;
+  --bg-card: #0c1730;
+  --bg-card-elevated: #112143;
+  --bg-input: #081228;
+  --border-subtle: rgba(56, 189, 248, 0.18);
+  --border-strong: rgba(34, 211, 238, 0.45);
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent-blue: #0ea5e9;
+  --accent-cyan: #22d3ee;
+  --accent-green: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-danger: #f43f5e;
+  --focus-ring: #38bdf8;
+  --shadow-card: 0 12px 32px rgba(2, 6, 23, 0.55);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --font-scale: 1;
+}
+
+html[data-font-size='large'] {
+  --font-scale: 1.125;
+}
+
+html[data-font-size='xlarge'] {
+  --font-scale: 1.25;
+}
+
+/* High-Contrast Accessibility Theme */
+html.high-contrast {
+  --bg-canvas: #000000;
+  --bg-card: #050505;
+  --bg-card-elevated: #0d0d0d;
+  --bg-input: #000000;
+  --border-subtle: #00ffff;
+  --border-strong: #ffff00;
+  --text-primary: #ffffff;
+  --text-secondary: #f8fafc;
+  --text-muted: #e2e8f0;
+  --accent-blue: #00e5ff;
+  --accent-cyan: #00ffff;
+  --accent-green: #00ff88;
+  --accent-amber: #ffff00;
+  --accent-danger: #ff4d6d;
+  --focus-ring: #ffff00;
+  --shadow-card: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(14, 165, 233, 0.14), transparent 42%),
+    radial-gradient(circle at 88% 10%, rgba(34, 211, 238, 0.09), transparent 36%),
+    var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+html.high-contrast body {
+  background: #000000;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 999;
+  padding: 12px 18px;
+  background: var(--accent-cyan);
+  color: #060d1f;
+  font-weight: 700;
+  border-radius: 0 0 12px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}

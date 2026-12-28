@@ -1,0 +1,32 @@
+# Python environments
+.venv/
+venv/
+vision_env/
+__pycache__/
+*.pyc
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+
+# AI model weights
+*.pt
+*.onnx
+*.pth
+
+# Logs and cache
+*.log
+.cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

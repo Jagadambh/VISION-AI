@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="VisionMate logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1736" />
+      <stop offset="100%" stop-color="#060d1f" />
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <path
+    d="M72 256 C122 152 192 120 256 120 C320 120 390 152 440 256 C390 360 320 392 256 392 C192 392 122 360 72 256 Z"
+    fill="none"
+    stroke="url(#ring)"
+    stroke-width="28"
+    stroke-linejoin="round"
+  />
+  <circle cx="256" cy="256" r="76" fill="none" stroke="url(#ring)" stroke-width="24" />
+  <circle cx="256" cy="256" r="32" fill="#22d3ee" />
+  <circle cx="282" cy="230" r="10" fill="#e0f2fe" />
+</svg>
