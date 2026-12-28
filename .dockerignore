@@ -1,0 +1,14 @@
+.git
+**/.env
+**/.env.*
+**/.venv
+**/venv
+**/vision_env
+**/node_modules
+**/dist
+**/__pycache__
+**/*.pyc
+**/*.pt
+**/*.pth
+**/*.onnx
+**/*.log
